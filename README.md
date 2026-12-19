@@ -1,11 +1,22 @@
 # 🐾 Chibi Pet — a chibi desktop pet
 
+[![CI](https://github.com/zzz8881010/chibi-pet-app/actions/workflows/ci.yml/badge.svg)](https://github.com/zzz8881010/chibi-pet-app/actions/workflows/ci.yml)
+[![Deploy web demo](https://github.com/zzz8881010/chibi-pet-app/actions/workflows/pages.yml/badge.svg)](https://github.com/zzz8881010/chibi-pet-app/actions/workflows/pages.yml)
+
 English | [简体中文](README.zh-CN.md)
 
 A cute chibi desktop pet that keeps you company while you work:
 she wanders, sleeps, reacts to pokes, chats, reminds you to stretch and
 drink water, and quietly accompanies your focus sessions. Import your own
 chibi image and she becomes your character.
+
+<p align="center">
+  <a href="https://zzz8881010.github.io/chibi-pet-app/">
+    <img src="assets/screenshot-mobile.png" alt="Chibi Pet running on a phone" width="320">
+  </a>
+</p>
+
+**Try it now:** [Live web demo](https://zzz8881010.github.io/chibi-pet-app/) · [Download Android APK](https://github.com/zzz8881010/chibi-pet-app/releases/tag/v0.1.0-alpha) · [All releases](https://github.com/zzz8881010/chibi-pet-app/releases)
 
 ![expressions](assets/contact-sheet.png)
 
@@ -200,3 +211,5 @@ Cubism are trademarks of Live2D Inc.; Cubism Core is not distributed here.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+If she makes your day a little nicer, a ⭐ on GitHub is appreciated. 🐾

@@ -1,10 +1,21 @@
 # 🐾 Chibi Pet — QQ人桌面宠物
 
+[![CI](https://github.com/zzz8881010/chibi-pet-app/actions/workflows/ci.yml/badge.svg)](https://github.com/zzz8881010/chibi-pet-app/actions/workflows/ci.yml)
+[![Deploy web demo](https://github.com/zzz8881010/chibi-pet-app/actions/workflows/pages.yml/badge.svg)](https://github.com/zzz8881010/chibi-pet-app/actions/workflows/pages.yml)
+
 [English](README.md) | 简体中文
 
 一只可爱的 QQ 人桌面宠物，陪你办公：她会溜达、睡觉、被戳有反应、
 能聊天、提醒你久坐喝水，专注时安静陪着你。还能导入你自己的
 QQ 人图片，她就变成你的角色。
+
+<p align="center">
+  <a href="https://zzz8881010.github.io/chibi-pet-app/">
+    <img src="assets/screenshot-mobile.png" alt="手机上的 Chibi Pet" width="320">
+  </a>
+</p>
+
+**在线试玩：** [网页 Demo](https://zzz8881010.github.io/chibi-pet-app/) · [下载安卓 APK](https://github.com/zzz8881010/chibi-pet-app/releases/tag/v0.1.0-alpha) · [所有 Release](https://github.com/zzz8881010/chibi-pet-app/releases)
 
 ![表情](assets/contact-sheet.png)
 
@@ -163,3 +174,5 @@ Cubism Core。
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
+
+如果她能让你的一天轻松一点，欢迎送一个 ⭐ 支持一下。🐾
