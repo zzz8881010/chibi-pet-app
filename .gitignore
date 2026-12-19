@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+target/
+build/
+.gradle/
+.kotlin/
+desktop/src-tauri/gen/
+
+# Android local/signing files
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# iOS / Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
